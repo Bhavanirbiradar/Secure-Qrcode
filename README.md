@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🔐 Secure QR Code Scanner
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
@@ -45,7 +45,7 @@ The Secure QR Code Scanner project aims to provide a reliable and efficient solu
 
 ### 1. Clone the repository
 
-git clone https://github.com/DivyashreeGP/Secure-QR-code-Scanner.git
+git clone https://github.com/Bhavanirbiradar/Secure-QRcode.git
 cd Secure-QR-code-Scanner
 
 ### 2. Set up a virtual environment
@@ -80,7 +80,7 @@ python qr_scanner.py
 - **Dataset:** URLs labeled as safe or phishing  
 - **Features:** IP usage, URL length, suspicious keywords, etc.  
 - **Algorithm:** Random Forest / SVM  
-- **Model Host:** [Hugging Face Model Link](https://huggingface.co/your-model-name) ← *(Replace with actual model link)*
+- **Model Host:** [Hugging Face Model Link](https://huggingface.co/your-model-name)
 
 
 ## 🔐 Security Notes
@@ -124,7 +124,7 @@ The **Secure QR Code Scanner** is also available as a responsive **Web Applicati
 ### ⚙️ How to Run Locally
 
 ```bash
-git clone https://github.com/DivyashreeGP/Secure-QR-Code.git
+git clone https://github.com/Bhavanirbiradar/Secure-QRcode.git
 cd Secure-QR-Code/Web-app
 Activate virtual environment
 python app.py
@@ -153,4 +153,4 @@ python app.py
 Licensed under the [MIT License](LICENSE).
 =======
 # Secure-Qrcode
->>>>>>> 0e26e036969e369d31a3d4b473e4e4af912cf578
+

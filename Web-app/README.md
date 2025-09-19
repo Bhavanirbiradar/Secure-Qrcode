@@ -49,7 +49,7 @@ The user is notified instantly via popup alerts.
 Dataset: URLs labeled as safe or phishing
 Features: IP usage, URL length, suspicious keywords, etc.
 Algorithm: Random Forest / SVM
-Model Host: Hugging Face Model Link ← (Replace with actual model link)
+Model Host: Hugging Face
 🔐 Security Notes
 Secrets and credentials removed using git filter-repo
 Model securely hosted on Hugging Face

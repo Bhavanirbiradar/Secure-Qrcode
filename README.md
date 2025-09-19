@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔐 Secure QR Code Scanner
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
@@ -150,3 +151,6 @@ python app.py
 ## 📜 License
 
 Licensed under the [MIT License](LICENSE).
+=======
+# Secure-Qrcode
+>>>>>>> 0e26e036969e369d31a3d4b473e4e4af912cf578
